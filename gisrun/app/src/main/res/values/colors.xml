@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="placeHolder">#FFB432</color>
+    <color name="primary">#FFFFFF</color>
+    <color name="select">#4E99FF</color>
+    <color name="terminate">#F95F5F</color>
+</resources>
